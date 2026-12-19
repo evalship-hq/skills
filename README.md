@@ -43,7 +43,7 @@ The skill is one file, [skills/evalship/SKILL.md](skills/evalship/SKILL.md), and
 
 ## What evalship gets
 
-Checking a change sends evalship each try's result: whether it passed, why it failed, and its cost and time. Never code, inputs or replies, and evalship keeps none of it. Reading a pull request comment sends nothing.
+Checking a change sends evalship each try's result, once you say yes: whether it passed, why it failed, and its cost and time. Never code, inputs or replies, and evalship keeps none of it. Reading a pull request comment sends nothing.
 
 Your evals run on your machine or in your CI, with your keys. evalship never gets your secrets or a copy of your repository. [Security](https://evalship.com/security) and [Privacy](https://evalship.com/privacy) have the details.
 

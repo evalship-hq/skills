@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "evalship",
-  "version": "1.1.0",
-  "description": "Run evals before and after a prompt or model change to see if it made your AI feature worse. It also reads evalship's pull request comment as a report.",
+  "version": "1.1.1",
+  "description": "Run evals before and after a prompt or model change to see if it made your AI feature worse. Set up evals on pull requests, and act on evalship's pull request comment.",
   "author": {
     "name": "evalship",
     "url": "https://evalship.com"
