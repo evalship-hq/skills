@@ -2,10 +2,18 @@
 
 Your coding agent checks AI changes the way it runs tests: before it says a change to a prompt, a model or an LLM call is done, it runs the evals the change affects before and after, and [evalship](https://evalship.com) says whether it got worse beyond chance.
 
+Install once for all your repositories. Choose one method per agent.
+
 In Claude Code:
 
 ```
 /plugin install evalship --marketplace evalship-hq/skills
+```
+
+For Codex, run in your terminal:
+
+```sh
+codex plugin marketplace add evalship-hq/skills && codex plugin add evalship@evalship
 ```
 
 In Gemini CLI:
@@ -14,11 +22,13 @@ In Gemini CLI:
 gemini extensions install https://github.com/evalship-hq/skills
 ```
 
-In Codex, Cursor and other agents that read skills:
+For Cursor and other agents that read skills, run in your terminal:
 
 ```sh
-npx skills add https://evalship.com
+npx skills add https://evalship.com -g
 ```
+
+Use `--project` instead of `-g` to install only in the current repository.
 
 ## What your agent does with it
 

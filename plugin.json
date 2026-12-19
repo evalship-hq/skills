@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "evalship",
+  "version": "1.0.0",
+  "description": "Run evals before and after a prompt or model change to see if it made your AI feature worse. Set up evals on pull requests and monitor AI calls in production.",
+  "author": {
+    "name": "evalship",
+    "url": "https://evalship.com"
+  },
+  "homepage": "https://evalship.com",
+  "repository": "https://github.com/evalship-hq/skills",
+  "license": "MIT",
+  "keywords": ["evalship", "eval", "evals", "LLM evals", "prompt evaluation", "prompt regression", "model comparison"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "evalship",
+        "shortDescription": "Evals for AI changes",
+        "longDescription": "Check whether a prompt or model change made your AI feature worse beyond chance. Your coding agent runs the affected evals in your repository with your keys and sends the results to evalship. Comparing a change needs no account. Connect a repository to check pull requests, optimize costs or monitor AI calls in production.",
+        "developerName": "evalship",
+        "category": "Developer Tools",
+        "websiteURL": "https://evalship.com",
+        "supportURL": "https://github.com/evalship-hq/skills/issues",
+        "privacyPolicyURL": "https://evalship.com/privacy",
+        "termsOfServiceURL": "https://evalship.com/terms",
+        "composerIcon": "./.claude-plugin/icon.png",
+        "logo": "./.claude-plugin/icon.png"
+      }
+    }
+  }
+}
