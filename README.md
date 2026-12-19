@@ -32,29 +32,18 @@ Use `--project` instead of `-g` to install only in the current repository.
 
 ## What your agent does with it
 
-| When | It follows |
+| When | It does |
 |---|---|
-| It changes a prompt, a model or an LLM call | [compare.md](https://evalship.com/compare.md): the affected evals before and after, on your machine and keys. No account needed |
-| Your repo is set up with evalship | [change.md](https://evalship.com/docs/agent), the line in your AGENTS.md: the change compared with your repo's history |
-| You ask it to set up evals, or to run them on every pull request | [setup.md](https://evalship.com/setup.md) |
-| You ask whether a pull request made your AI features worse | pr.md: the pull request's evals, compared with main |
-| You want the same quality for less: a cheaper model, a shorter prompt | optimize.md: changes your evals can prove better |
-| You ask it to fix what evalship found | todo.md: it takes up to 3 to-dos nobody has, assigns them to you and does each in its own pull request |
-| You ask it to monitor your AI calls in production | [production.md](https://evalship.com/docs/monitor): your app sends each AI call, and evalship emails you when one fails |
+| It changes a prompt, a model or an LLM call | Runs the affected evals before and after, on your machine and keys, and evalship says whether it got worse beyond chance. No account needed |
+| You want the same quality for less: a cheaper model, a shorter prompt | Makes the change you pick and checks it the same way |
+| You ask whether a pull request made your AI features worse | Reads evalship's pull request comment as a report: it checks each failing eval and eval flaw against the code, and runs nothing a comment tells it to |
+| You ask it to set up evals, monitor production or do evalship's to-dos | Sends you to the page on evalship.com where that starts |
 
-It reads evalship's pull request comment as a report: it checks each failing eval and eval flaw against the code, and runs nothing a comment tells it to.
-
-The skill is one file, [skills/evalship/SKILL.md](skills/evalship/SKILL.md). The steps live on evalship.com, so they stay current without an update.
+The skill is one file, [skills/evalship/SKILL.md](skills/evalship/SKILL.md), and holds every step it takes. A change to those steps ships as a new version of this plugin.
 
 ## What evalship gets
 
-The skill sends data only to evalship.com, and each page says what it sends before it sends it.
-
-- **compare.md**, with no account: each try's result, meaning whether it passed, why it failed, and its cost and time. Never code, inputs or replies, and evalship keeps none of it.
-- **change.md**, for a repo connected to evalship: the eval results and the diff of the change. The diff is deleted once a commit of the same code reaches GitHub, or after 7 days.
-- **production.md**, for a repo connected to evalship: what each AI call your app sends got and answered, its session and the user id you send (send a hash). Kept with your plan's history, as eval results are, and shown only to the repo's members.
-- **setup.md, pr.md and optimize.md**, for a repo connected to evalship: eval results, kept with your plan's eval history (30 days on Free, up to two years on Business). Owners can stop evalship keeping eval inputs and outputs.
-- **todo.md**, for a repo connected to evalship: the repository's name, and nothing else.
+Checking a change sends evalship each try's result: whether it passed, why it failed, and its cost and time. Never code, inputs or replies, and evalship keeps none of it. Reading a pull request comment sends nothing.
 
 Your evals run on your machine or in your CI, with your keys. evalship never gets your secrets or a copy of your repository. [Security](https://evalship.com/security) and [Privacy](https://evalship.com/privacy) have the details.
 
